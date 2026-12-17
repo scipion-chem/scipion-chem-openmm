@@ -34,7 +34,7 @@ from .constants import *
 
 _version_ = '0.1'
 _logo = "openmm_logo.png"
-_references = ['']
+_references = []
 
 class Plugin(pwchem.Plugin):
     @classmethod
